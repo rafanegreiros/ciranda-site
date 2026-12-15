@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual da marca · Ciranda para o Amanhã</title>
+<style>
+  /* Fontes carregadas direto da pasta "Familia tipográfica" (abra este arquivo de dentro da pasta Marca Ciranda) */
+  /* Versão web: Fredoka, Fraunces e Nunito Sans (todas OFL) servidas daqui. */
+  @font-face { font-family: "Fredoka"; src: url("fonts/fredoka.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("fonts/fraunces-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Nunito Sans"; src: url("fonts/nunito-sans.woff2") format("woff2"); font-weight: 200 1000; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Nunito Sans"; src: url("fonts/nunito-sans-italic.woff2") format("woff2"); font-weight: 200 1000; font-style: italic; font-display: swap; }
+
+  :root {
+    --roxo: #603F89; --laranja: #F1A053; --verde: #88BFB5;
+    --roxo-escuro: #2B1A42; --creme: #FBF6EE; --tinta: #261A38; --tinta-suave: #5D536B; --linha: #E7DFD3;
+    --display: "Fredoka", "Nunito Sans", system-ui, sans-serif;
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Nunito Sans", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--creme); color: var(--tinta); font: 17px/1.65 var(--sans); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header.capa { background: #fff; color: var(--tinta); padding: 72px 0 64px; position: relative; overflow: hidden; border-bottom: 6px solid var(--laranja); }
+  header.capa img { width: 200px; display: block; margin-bottom: 36px; }
+  header.capa .spiral { position: absolute; right: -40px; top: 40px; width: 420px; opacity: .9; }
+  .rotulo { font: 700 13px/1 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--verde); margin: 0 0 14px; }
+  h1 { color: var(--roxo); font: 600 clamp(40px, 6vw, 68px)/1.02 var(--serif); font-variation-settings: "SOFT" 100, "opsz" 144; letter-spacing: -.02em; margin: 0; }
+  h1 em { color: var(--laranja); font-weight: 500; }
+  .capa p { max-width: 620px; color: var(--tinta-suave); margin: 20px 0 0; }
+  section { padding: 64px 0; border-bottom: 1px solid var(--linha); }
+  h2 { font: 700 30px/1.15 var(--display); letter-spacing: .01em; color: var(--roxo); margin: 0 0 8px; }
+  h3 { font: 700 18px/1.3 var(--display); letter-spacing: .02em; margin: 32px 0 8px; }
+  .intro { color: var(--tinta-suave); max-width: 680px; margin: 0 0 32px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .cor { border-radius: 16px; overflow: hidden; background: #fff; border: 1px solid var(--linha); }
+  .cor .amostra { height: 120px; }
+  .cor .info { padding: 14px 16px; font-size: 14px; }
+  .cor b { font: 700 15px var(--display); display: block; margin-bottom: 4px; }
+  code { font: 13px/1.4 ui-monospace, Menlo, monospace; background: #F1EBE2; padding: 2px 6px; border-radius: 6px; }
+  .aviso { background: #FFF3E3; border: 1px solid #F3D3A8; border-radius: 14px; padding: 16px 20px; margin: 24px 0; font-size: 15px; }
+  .aviso b { font-family: var(--display); }
+  .fonte { background: #fff; border: 1px solid var(--linha); border-radius: 18px; padding: 28px; margin-bottom: 20px; }
+  .fonte .amostra-txt { margin: 8px 0 14px; color: var(--roxo-escuro); }
+  .fonte dl { display: grid; grid-template-columns: 140px 1fr; gap: 6px 16px; font-size: 14px; margin: 0; }
+  .fonte dt { font: 700 13px var(--display); letter-spacing: .04em; color: var(--tinta-suave); text-transform: uppercase; }
+  .fonte dd { margin: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #fff; border-radius: 14px; overflow: hidden; }
+  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { font: 700 12px var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-suave); background: #F7F1E8; }
+  .pecas { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  .peca { background: #fff; border: 1px solid var(--linha); border-radius: 16px; padding: 18px; text-align: center; font-size: 13px; }
+  .peca img { width: 100%; height: 110px; object-fit: contain; margin-bottom: 10px; }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  .sim, .nao { font: 700 13px var(--display); letter-spacing: .06em; }
+  .sim { color: #2E7D5B; } .nao { color: #B3412E; }
+  footer { padding: 40px 0 64px; font-size: 13px; color: var(--tinta-suave); }
+  @page { size: A4; margin: 14mm 0; }
+  @media print {
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { font-size: 13px; background: #fff; }
+    section { padding: 28px 0; border: 0; break-before: page; }
+    header.capa { padding: 40px 0 48px; }
+    h2 { break-after: avoid; } h3 { break-after: avoid; }
+    .cor, .fonte, .peca, .aviso, tr, li, .intro { break-inside: avoid; }
+    table { break-inside: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="capa">
+  <div class="wrap">
+    <img class="spiral" src="img/spiral.webp" alt="">
+    <img src="img/logo.webp" alt="Ciranda para o Amanhã">
+    <p class="rotulo" style="color:var(--roxo)">Manual da marca · v1 · dezembro 2026</p>
+    <h1>Uma roda só é ciranda quando ninguém fica <em>de fora.</em></h1>
+    <p>Guia rápido de cores, tipografia, elementos e imagem para o site, a vaquinha, as apresentações, os documentos e as redes sociais da Associação Ciranda para o Amanhã.</p>
+  </div>
+</header>
+
+<!-- CORES -->
+<section>
+  <div class="wrap">
+    <h2>Cores</h2>
+    <p class="intro">Três cores principais, uma para cada elemento do símbolo, e quatro de apoio para fundos e textos.</p>
+    <div class="grid">
+      <div class="cor"><div class="amostra" style="background:#603F89"></div><div class="info"><b>Roxo Ciranda</b><code>#603F89</code> · RGB 96 63 137<br>Cor principal. Ciranda roxa, fundos de destaque, títulos.</div></div>
+      <div class="cor"><div class="amostra" style="background:#F1A053"></div><div class="info"><b>Laranja Ciranda</b><code>#F1A053</code> · RGB 241 160 83<br>Ciranda laranja, botões de doação, palavras em destaque.</div></div>
+      <div class="cor"><div class="amostra" style="background:#88BFB5"></div><div class="info"><b>Verde-água Spiral</b><code>#88BFB5</code> · RGB 136 191 181<br>Spiral, rótulos e detalhes. Pouca área.</div></div>
+    </div>
+    <h3>Cores de apoio</h3>
+    <div class="grid">
+      <div class="cor"><div class="amostra" style="background:#2B1A42"></div><div class="info"><b>Roxo noite</b><code>#2B1A42</code><br>Fundos escuros e sombras sobre foto.</div></div>
+      <div class="cor"><div class="amostra" style="background:#FBF6EE"></div><div class="info"><b>Creme</b><code>#FBF6EE</code><br>Fundo padrão de páginas e documentos.</div></div>
+      <div class="cor"><div class="amostra" style="background:#261A38"></div><div class="info"><b>Tinta</b><code>#261A38</code><br>Texto principal.</div></div>
+      <div class="cor"><div class="amostra" style="background:#5D536B"></div><div class="info"><b>Tinta suave</b><code>#5D536B</code><br>Texto de apoio e legendas.</div></div>
+    </div>
+    <div class="aviso"><b>Atenção:</b> os arquivos PNG atuais do logo usam tons um pouco diferentes dos oficiais: roxo <code>#663D8E</code>, laranja <code>#FF9B3F</code> e verde <code>#77C1B5</code>. Ao receber o logo em vetor, vale reexportar com as cores oficiais desta página.</div>
+    <h3>Contraste</h3>
+    <ul>
+      <li><span class="sim">USE</span> branco sobre roxo, roxo sobre creme, roxo noite sobre laranja (botões).</li>
+      <li><span class="nao">EVITE</span> texto branco sobre laranja ou sobre verde-água: o contraste fica baixo para leitura.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TIPOGRAFIA -->
+<section>
+  <div class="wrap">
+    <h2>Tipografia</h2>
+    <p class="intro">Três famílias com papéis bem separados: a Fredoka organiza, a Fraunces emociona e a Nunito Sans conta a história.</p>
+
+    <div class="fonte">
+      <p class="rotulo" style="color:var(--roxo)">Títulos, tópicos e rótulos</p>
+      <div class="amostra-txt" style="font:600 40px/1.1 var(--display)">Fredoka SemiBold</div>
+      <div class="amostra-txt" style="font:600 15px/1 var(--display); letter-spacing:.12em; text-transform:uppercase">Associação Ciranda para o Amanhã · desde 2016</div>
+      <dl>
+        <dt>Uso</dt><dd>Títulos de seção, tópicos, rótulos (em caixa alta com espaçamento), menu, botões e números de impacto.</dd>
+        <dt>Pesos</dt><dd>SemiBold (principal). Medium e Bold quando precisar de mais leveza ou mais peso.</dd>
+        <dt>Arquivos</dt><dd><code>Familia tipográfica/Fredoka/estatica/</code> para Word, PowerPoint e Keynote (instalar os 3 arquivos .ttf).<br><code>Familia tipográfica/Fredoka/variavel/</code> para Figma, Adobe e web.</dd>
+        <dt>Licença</dt><dd>SIL Open Font License (OFL): livre para qualquer uso, inclusive comercial e web.</dd>
+        <dt>Por que Fredoka</dt><dd>Substitui a Altair (Zetafonts), que a Ciranda não tem licenciada. Tem o mesmo desenho arredondado e o "a" de uma volta só. <b>O logo continua como está</b> (as letras já estão em curvas); só não usar a Altair em peças novas.</dd>
+      </dl>
+    </div>
+
+    <div class="fonte">
+      <p class="rotulo" style="color:var(--roxo)">Frases de destaque</p>
+      <div class="amostra-txt" style="font:600 46px/1.05 var(--serif); font-variation-settings:'SOFT' 100,'opsz' 144; letter-spacing:-.02em">Uma roda só é ciranda quando ninguém fica <em style="font-weight:500;color:var(--laranja)">de fora.</em></div>
+      <dl>
+        <dt>Uso</dt><dd>Manifesto, frases de abertura, citações e títulos emocionais. Uma frase por página ou seção, nunca em textos longos.</dd>
+        <dt>Estilo</dt><dd><b>Fraunces Soft SemiBold</b> (eixo SOFT 100, que arredonda as serifas e conversa com o logo). Ênfase em <b><i>Medium Italic</i></b>, na cor laranja.</dd>
+        <dt>Arquivos</dt><dd><code>Familia tipográfica/Fraunces/estatica/</code> para Word, PowerPoint e Keynote (instalar os 3 arquivos .ttf).<br><code>Familia tipográfica/Fraunces/variavel/</code> para Figma, Adobe e web.</dd>
+        <dt>Licença</dt><dd>SIL Open Font License (OFL): livre para qualquer uso, inclusive comercial e web.</dd>
+      </dl>
+    </div>
+
+    <div class="fonte">
+      <p class="rotulo" style="color:var(--roxo)">Corpo de texto</p>
+      <div class="amostra-txt" style="font:400 19px/1.6 var(--sans); max-width:640px">Cuidamos de crianças e jovens que vivem em abrigos de São Paulo, com educação, saúde, afeto e oportunidades reais de futuro. <i>Desde 2016, ao lado de quem mais precisa.</i> <b>Toda ajuda faz a roda girar.</b></div>
+      <dl>
+        <dt>Uso</dt><dd>Parágrafos, legendas, formulários, documentos e textos longos. Substitui a Myriad Pro.</dd>
+        <dt>Pesos</dt><dd>Regular, Italic, Bold e ExtraBold.</dd>
+        <dt>Arquivos</dt><dd><code>Familia tipográfica/Nunito Sans/estatica/</code> para Office (aparece como "Nunito Sans Ciranda").<br><code>Familia tipográfica/Nunito Sans/variavel/</code> para Figma, Adobe e web.</dd>
+        <dt>Licença</dt><dd>SIL Open Font License (OFL): livre para qualquer uso.</dd>
+      </dl>
+    </div>
+
+    <h3>Hierarquia</h3>
+    <table>
+      <tr><th>Nível</th><th>Fonte</th><th>Site (desktop → celular)</th><th>Documento / apresentação</th></tr>
+      <tr><td>Frase de destaque</td><td>Fraunces Soft SemiBold</td><td>96 → 40 px, entrelinha 1.0</td><td>40–60 pt</td></tr>
+      <tr><td>Título de seção</td><td>Fredoka SemiBold</td><td>48 → 30 px</td><td>28–36 pt</td></tr>
+      <tr><td>Rótulo / tópico</td><td>Fredoka SemiBold, caixa alta, +12% espaço</td><td>14 → 13 px</td><td>10–12 pt</td></tr>
+      <tr><td>Botão e menu</td><td>Fredoka SemiBold</td><td>15 px</td><td>—</td></tr>
+      <tr><td>Texto</td><td>Nunito Sans Regular</td><td>18 → 17 px, entrelinha 1.6</td><td>11–12 pt</td></tr>
+      <tr><td>Legenda</td><td>Nunito Sans Italic</td><td>14 px</td><td>9 pt</td></tr>
+    </table>
+    <p class="intro" style="margin-top:16px">A Myriad Pro (Regular e Italic) continua na pasta para abrir arquivos antigos, mas não deve ser usada em peças novas.</p>
+  </div>
+</section>
+
+<!-- ELEMENTOS -->
+<section>
+  <div class="wrap">
+    <h2>Logo e elementos</h2>
+    <p class="intro">O símbolo é uma ciranda: duas formas em roda (laranja e roxa), o spiral verde-água como movimento e o nome no centro.</p>
+    <div class="pecas">
+      <div class="peca"><img src="img/logo.webp" alt=""><b>Logo completo</b><br>Logo.png</div>
+      <div class="peca"><img src="img/ciranda-roxa.webp" alt=""><b>Ciranda roxa</b><br>Ciranda-Roxa.png</div>
+      <div class="peca"><img src="img/ciranda-laranja.webp" alt=""><b>Ciranda laranja</b><br>Ciranda-Laranja.png</div>
+      <div class="peca"><img src="img/spiral.webp" alt=""><b>Spiral</b><br>Spiral.png</div>
+    </div>
+    <h3>Uso</h3>
+    <ul>
+      <li><span class="sim">USE</span> as cirandas soltas como fundo de seções, molduras de foto e marcadores, com rotação livre.</li>
+      <li><span class="sim">USE</span> o spiral como gesto de movimento: sublinhar uma palavra, ligar elementos, abrir uma seção.</li>
+      <li><span class="sim">USE</span> área de respiro ao redor do logo de pelo menos a altura da palavra "CIRANDA".</li>
+      <li><span class="nao">NÃO</span> distorça, recolora ou aplique sombra pesada no logo; não reescreva o nome com outra fonte.</li>
+      <li><span class="nao">NÃO</span> use o logo menor que 64 px (tela) ou 18 mm (impressão).</li>
+    </ul>
+    <h3>Logo animado (site)</h3>
+    <p>No site, o logo é montado em 6 camadas: ciranda laranja, ciranda roxa, spiral, "CIRANDA", "PARA O" e "amanhã". Ao abrir, as cirandas giram até o lugar, o spiral se desenha e as palavras encaixam com um zoom leve. Ao rolar, as cirandas giram em sentidos opostos. Movimento sempre sutil, e desligado para quem pede menos movimento no sistema.</p>
+    <div class="aviso"><b>Falta:</b> o logo em vetor (SVG, AI ou PDF). Os PNGs têm 800 px e ficam no limite em telas de alta resolução e impressão grande. O "amanhã" usa uma fonte manuscrita que não está na pasta: se houver o nome dela, vale registrar aqui.</div>
+  </div>
+</section>
+
+<!-- IMAGEM -->
+<section>
+  <div class="wrap">
+    <h2>Fotografia e imagem</h2>
+    <ul>
+      <li><b>Proteção:</b> crianças e adolescentes acolhidos não podem ser identificados (ECA, arts. 17 e 247). Use fotos de costas, mãos, detalhes, desfoque, ou imagens ilustrativas. Rosto só com autorização da instituição e da Vara da Infância.</li>
+      <li><b>Diversidade:</b> os grupos retratados devem refletir as crianças atendidas, com diferentes tons de pele, cabelos e idades.</li>
+      <li><b>Luz:</b> natural e quente, fim de tarde; cenas ao ar livre, de convivência e movimento.</li>
+      <li><b>Imagens geradas por IA</b> (como a roda de crianças do site) são ilustrativas: não as apresente como foto de crianças atendidas.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- VOZ -->
+<section>
+  <div class="wrap">
+    <h2>Jeito de falar</h2>
+    <table>
+      <tr><th>Prefira</th><th>Evite</th><th>Por quê</th></tr>
+      <tr><td>crianças e jovens acolhidos</td><td>menores, abrigados, carentes</td><td>Fala da pessoa, não da condição.</td></tr>
+      <tr><td>serviço de acolhimento, abrigo</td><td>orfanato</td><td>A maioria tem família; o termo correto é acolhimento.</td></tr>
+      <tr><td>apoiar, caminhar junto, fazer parte da roda</td><td>salvar, ter pena</td><td>Parceria, não caridade.</td></tr>
+      <tr><td>"a gente", frases curtas, verbos de ação</td><td>jargão técnico e institucional</td><td>Próximo e claro, como uma conversa.</td></tr>
+      <tr><td>números com fonte e ano (ex.: 41 jovens em 2025)</td><td>"milhares de vidas transformadas" sem dado</td><td>Transparência gera confiança.</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Associação Ciranda para o Amanhã · CNPJ 29.231.907/0001-09 · Manual da marca v1 (dezembro 2026).
+  </div>
+</footer>
+</body>
+</html>
