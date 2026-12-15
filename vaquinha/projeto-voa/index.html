@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,100;1,9..144,400..800,100&family=Nunito+Sans:opsz,wght@6..12,400..800&family=Fredoka:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="vaquinha.css?v=8">
+  <link rel="stylesheet" href="vaquinha.css?v=10">
 </head>
 <body>
   <a class="skip" href="#meta">Pular para o conteúdo</a>
@@ -62,7 +62,25 @@
       </div>
     </section>
 
-    <!-- 1b. Filme do projeto: volta quando houver um filme aprovado pela ONG (CSS e JS da seção já prontos). -->
+    <!-- 1b. Filme do projeto (vertical, 9:16; o fundo preto do vídeo foi trocado pelo roxo da Ciranda) -->
+    <section class="vq-filme" id="filme" aria-labelledby="vq-filme-title">
+      <div class="vq-wrap vq-filme__grade">
+        <div class="vq-filme__texto">
+          <p class="vq-eyebrow">Assista <span class="vq-filme__dur" data-vq="filme-dur"></span></p>
+          <h2 class="vq-h2" id="vq-filme-title">Quem cuida desses jovens <em>conta por que o VOA importa.</em></h2>
+          <p class="vq-filme__lead">Gerentes, psicólogos e assistentes sociais das casas parceiras contam o que muda quando um jovem acolhido encontra apoio, estudo e afeto.</p>
+          <a class="vq-btn vq-btn--laranja" href="#doar">Quero doar</a>
+        </div>
+        <div class="vq-filme__quadro">
+          <video class="vq-filme__video" src="assets/filme-voa.mp4" poster="assets/filme-voa-capa.jpg" preload="none" playsinline controls hidden></video>
+          <button class="vq-filme__play" type="button" aria-label="Assistir ao vídeo do Projeto VOA, com som">
+            <img src="assets/filme-voa-capa.jpg" alt="" width="472" height="850" loading="lazy">
+            <span class="vq-filme__icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
 
     <!-- 2. Propósito -->
     <section class="vq-proposito" aria-labelledby="vq-prop">
@@ -215,6 +233,6 @@
   <a class="vq-btn vq-btn--laranja vq-flutuante" href="#doar" aria-hidden="true" tabindex="-1">Quero doar</a>
 
   <script src="../../numeros.js?v=3"></script>
-  <script src="vaquinha.js?v=4"></script>
+  <script src="vaquinha.js?v=5"></script>
 </body>
 </html>
