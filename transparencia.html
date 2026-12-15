@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prestação de contas · Ciranda para o Amanhã</title>
+  <meta name="claude:search" content="Página de prestação de contas de uma associação de São Paulo que cuida de crianças e jovens acolhidos. Mostra quanto entrou no ano, por mês e por forma de pagamento, para onde foi o dinheiro comparado ao orçado e os documentos oficiais. Painel de transparência de ONG, em roxo, laranja e verde.">
+  <meta name="description" content="Quanto entrou, para onde foi e os documentos da Associação Ciranda para o Amanhã.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,100;1,9..144,400..800,100&family=Nunito+Sans:opsz,wght@6..12,400..800&family=Fredoka:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=30">
+  <link rel="stylesheet" href="transparencia.css?v=1">
+</head>
+<body class="pg-interna">
+  <a class="skip" href="#painel">Pular para o conteúdo</a>
+  <header class="nav is-solid" id="nav">
+    <a class="nav__brand" href="index.html" aria-label="Ciranda para o Amanhã, página inicial">
+      <img src="assets/logo/logo-completo.webp" alt="" width="800" height="754">
+    </a>
+    <nav class="nav__links" id="menu" aria-label="Principal">
+      <a href="index.html#quem-somos">Quem somos</a>
+      <a href="index.html#como-atuamos">Como atuamos</a>
+      <a href="index.html#impacto">Impacto</a>
+      <a href="transparencia.html" aria-current="page">Transparência</a>
+      <a href="index.html#contato">Contato</a>
+    </nav>
+    <a class="btn btn--donate" href="index.html#ajudar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.8 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>
+      Doe agora
+    </a>
+    <button class="nav__toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="pc-topo" aria-labelledby="pc-title">
+      <img class="blob pc-topo__blob" src="assets/blob-laranja.png" alt="" aria-hidden="true">
+      <div class="wrap">
+        <p class="eyebrow">Transparência</p>
+        <h1 class="pc-topo__title" id="pc-title">Prestação de contas <em data-pc="ano">2026</em></h1>
+        <p class="pc-topo__lead">Cada real tem destino, e a gente mostra qual. Aqui estão o que entrou, para onde foi e os documentos da Associação Ciranda para o Amanhã.</p>
+        <p class="pc-selo" data-pc="selo" hidden></p>
+      </div>
+    </section>
+
+    <div class="pc-exemplo" data-pc="aviso-exemplo" hidden>
+      <div class="wrap"><strong>Valores de exemplo.</strong> Estes números são fictícios e mostram como o painel fica quando a planilha da Ciranda estiver publicada. <a href="#painel">Voltar ao painel real</a></div>
+    </div>
+
+    <section class="pc-painel" id="painel" aria-labelledby="pc-entrou">
+      <div class="wrap">
+        <div class="pc-vazio" data-pc="vazio" hidden>
+          <h2>O painel está quase pronto</h2>
+          <p>Os números entram aqui assim que a tesouraria da Ciranda publicar a planilha de prestação de contas. Sempre em totais por mês, por forma de pagamento e por destino.</p>
+          <a class="btn btn--copiar" href="#exemplo">Ver como fica com valores de exemplo</a>
+        </div>
+
+        <div data-pc="conteudo">
+          <h2 class="pc-h2" id="pc-entrou">Quanto entrou</h2>
+          <ul class="pc-kpis">
+            <li><span class="pc-kpi__num" data-pc="arrecadado">–</span><span class="pc-kpi__rot">arrecadados em <span data-pc="ano">2026</span></span></li>
+            <li><span class="pc-kpi__num" data-pc="doacoes">–</span><span class="pc-kpi__rot">doações recebidas</span></li>
+            <li><span class="pc-kpi__num" data-pc="investido">–</span><span class="pc-kpi__rot">já investidos nos projetos</span></li>
+          </ul>
+
+          <div class="pc-grid">
+            <figure class="pc-card pc-card--meses">
+              <figcaption><h3>Por mês</h3><ul class="pc-legenda" data-pc="legenda"></ul></figcaption>
+              <div class="pc-meses" data-pc="meses" role="img"></div>
+            </figure>
+            <figure class="pc-card">
+              <figcaption><h3>Por forma de pagamento</h3></figcaption>
+              <div class="pc-canais" data-pc="canais"></div>
+            </figure>
+          </div>
+
+          <h2 class="pc-h2">Para onde foi</h2>
+          <p class="pc-sub">Quanto já foi gasto em cada frente, comparado ao que estava orçado para o ano. Os gastos aparecem conforme acontecem.</p>
+          <ul class="pc-saidas" data-pc="saidas"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="pc-docs" aria-labelledby="pc-docs-title">
+      <div class="wrap pc-docs__grid">
+        <div>
+          <h2 class="pc-h2" id="pc-docs-title">Documentos</h2>
+          <p class="pc-sub">A Ciranda é uma associação sem fins lucrativos, com contas auditadas por contabilidade e assessoria jurídica especializada no terceiro setor.</p>
+          <div class="pc-nota">
+            <h3>Como os números chegam aqui</h3>
+            <p>A tesouraria registra as entradas e saídas numa planilha e publica só os totais. Este painel lê essa planilha e se atualiza sozinho.</p>
+            <h3>Privacidade</h3>
+            <p>Não mostramos nomes nem valores de quem doa. Só aparece no mural quem pediu para aparecer.</p>
+          </div>
+        </div>
+          <ul class="docs">
+            <li class="docs__item">
+              <span class="docs__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2.5L17.5 8H14V4.5zM8 13h8v1.6H8V13zm0 3.4h8V18H8v-1.6zM8 9.6h4v1.6H8V9.6z"/></svg></span>
+              <span class="docs__info"><strong>Relatório anual 2025</strong><span>Relatório anual de 2025</span></span>
+              <span class="docs__acao is-pendente">PDF em breve</span>
+            </li>
+            <li class="docs__item">
+              <span class="docs__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2.5L17.5 8H14V4.5zM8 13h8v1.6H8V13zm0 3.4h8V18H8v-1.6zM8 9.6h4v1.6H8V9.6z"/></svg></span>
+              <span class="docs__info"><strong>Balanço 2025</strong><span>Balanço patrimonial</span></span>
+              <span class="docs__acao is-pendente">PDF em breve</span>
+            </li>
+            <li class="docs__item">
+              <span class="docs__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2.5L17.5 8H14V4.5zM8 13h8v1.6H8V13zm0 3.4h8V18H8v-1.6zM8 9.6h4v1.6H8V9.6z"/></svg></span>
+              <span class="docs__info"><strong>Estatuto social</strong><span>Estatuto da associação</span></span>
+              <span class="docs__acao is-pendente">PDF em breve</span>
+            </li>
+            <li class="docs__item docs__item--cnpj">
+              <span class="docs__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6c0 5 3.8 9.7 9 10 5.2-.3 9-5 9-10V6l-9-4zm-1.2 14.2L7 12.4l1.4-1.4 2.4 2.4 4.8-4.8L17 10l-6.2 6.2z"/></svg></span>
+              <span class="docs__info"><strong>CNPJ</strong><span id="cnpj-valor">29.231.907/0001-09</span></span>
+              <button class="btn btn--copiar docs__copiar" type="button" data-copiar="#cnpj-valor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H6a2 2 0 0 0-2 2v12h2V3h10V1zm3 4H10a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H10V7h9v14z"/></svg><span>Copiar</span></button>
+            </li>
+          </ul>
+
+      </div>
+    </section>
+
+    <section class="pc-cta">
+      <div class="wrap">
+        <h2>Agora que você viu para onde vai, <em>que tal girar com a gente?</em></h2>
+        <a class="btn btn--primary" href="index.html#ajudar">Quero ajudar</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape__grid">
+      <a class="rodape__logo" href="index.html#inicio" aria-label="Ciranda para o Amanhã, início"><img src="assets/logo/logo-completo.webp" alt="" width="800" height="754" loading="lazy"></a>
+      <nav class="rodape__menu" aria-label="Rodapé">
+        <a href="index.html#quem-somos">Quem somos</a>
+        <a href="index.html#como-atuamos">Como atuamos</a>
+        <a href="index.html#impacto">Impacto</a>
+        <a href="index.html#ajudar">Como ajudar</a>
+        <a href="index.html#transparencia">Transparência</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+      <a class="btn btn--primary rodape__doe" href="index.html#ajudar">Doe agora</a>
+    </div>
+    <div class="wrap rodape__base">
+      <p>Associação Ciranda para o Amanhã · CNPJ 29.231.907/0001-09</p>
+      <p><a href="#privacidade">Política de privacidade</a> · © <span data-ano-atual>2026</span></p>
+    </div>
+  </footer>
+
+  <script src="transparencia.js?v=1"></script>
+</body>
+</html>

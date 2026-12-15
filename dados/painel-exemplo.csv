@@ -1,0 +1,40 @@
+tipo,mes,nome,valor,qtd,orcado
+info,,ano,2026,,
+info,,atualizado_em,2026-12-05,,
+info,,responsavel,Tesouraria da Ciranda (exemplo),,
+entrada,2026-01,PIX,2400,34,
+entrada,2026-01,Transferência,900,6,
+entrada,2026-02,PIX,2100,30,
+entrada,2026-02,Transferência,1200,8,
+entrada,2026-03,PIX,3800,54,
+entrada,2026-03,Transferência,1500,10,
+entrada,2026-04,PIX,2600,37,
+entrada,2026-04,Transferência,800,5,
+entrada,2026-05,PIX,2900,41,
+entrada,2026-05,Transferência,1000,7,
+entrada,2026-05,Cartão,600,12,
+entrada,2026-06,PIX,3100,44,
+entrada,2026-06,Transferência,1100,7,
+entrada,2026-06,Cartão,800,16,
+entrada,2026-07,PIX,2700,39,
+entrada,2026-07,Transferência,900,6,
+entrada,2026-07,Cartão,900,18,
+entrada,2026-08,PIX,2800,40,
+entrada,2026-08,Transferência,1300,9,
+entrada,2026-08,Cartão,1100,22,
+entrada,2026-09,PIX,3300,47,
+entrada,2026-09,Transferência,1200,8,
+entrada,2026-09,Cartão,1200,24,
+entrada,2026-10,PIX,4200,60,
+entrada,2026-10,Transferência,1600,11,
+entrada,2026-10,Cartão,1500,30,
+entrada,2026-11,PIX,3600,51,
+entrada,2026-11,Transferência,1400,9,
+entrada,2026-11,Cartão,1700,34,
+saida,,Projeto de Alfabetização,14200,,18000
+saida,,Psicoterapia,9800,,12000
+saida,,Cursos complementares,3100,,5000
+saida,,Apoio à saúde,2400,,4000
+saida,,Cestas básicas,6900,,8000
+saida,,Campanhas (Páscoa, Dia das Crianças e Natal),5600,,7000
+saida,,Contabilidade e assessoria jurídica,4800,,6000

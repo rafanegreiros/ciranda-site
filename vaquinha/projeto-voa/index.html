@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeto VOA · vaquinha da Ciranda para o Amanhã</title>
+  <meta name="claude:search" content="Página de campanha de arrecadação de uma associação de São Paulo para preparar jovens acolhidos para a vida adulta e o trabalho em 2027 (Projeto VOA: Vivência, Oportunidade e Autonomia). Mostra a meta de 160 mil reais, de onde vêm os outros recursos, o método em quatro passos, o orçamento do projeto e as formas de doar. Vaquinha online de ONG, em laranja e roxo.">
+  <meta name="description" content="Projeto VOA: Vivência, Oportunidade e Autonomia. Ajude a Ciranda para o Amanhã a preparar jovens acolhidos para a vida adulta e o trabalho.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,100;1,9..144,400..800,100&family=Nunito+Sans:opsz,wght@6..12,400..800&family=Fredoka:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vaquinha.css?v=8">
+</head>
+<body>
+  <a class="skip" href="#meta">Pular para o conteúdo</a>
+
+  <header class="vq-topo">
+    <a class="vq-marca" href="../../index.html" aria-label="Ciranda para o Amanhã, ir para o site">
+      <img src="../../assets/logo/logo-completo.webp" alt="" width="800" height="754">
+    </a>
+    <a class="vq-btn vq-btn--laranja vq-topo__doar" href="#doar">Quero doar</a>
+  </header>
+
+  <div class="vq-exemplo" data-vq="aviso-exemplo" hidden>
+    <strong>Valores de exemplo.</strong> O valor arrecadado abaixo é fictício e mostra como a barra fica com a vaquinha em andamento. <a href="#meta">Ver o valor real</a>
+  </div>
+
+  <main>
+    <!-- 1. Abertura com a meta -->
+    <section class="vq-hero" id="meta" aria-labelledby="vq-title">
+      <div class="vq-wrap vq-hero__grid">
+        <div class="vq-hero__copy">
+          <p class="vq-eyebrow">Vaquinha 2027 · Ciranda para o Amanhã</p>
+          <h1 class="vq-hero__title" id="vq-title"><span class="vq-hero__nome">Projeto <em>VOA</em></span><span class="vq-hero__sigla"><b>V</b>ivência, <b>O</b>portunidade e <b>A</b>utonomia</span></h1>
+          <p class="vq-hero__frase">Transformar acolhimento em <em>oportunidades reais de autonomia.</em></p>
+          <p class="vq-hero__lead">Jovens que crescem em abrigos precisam sair, aos 18 anos, prontos para a vida adulta e o trabalho. Em 2027, o piloto nas duas Casas Lares Estrela do Amanhã vai acompanhar cada jovem num caminho feito sob medida, com atenção prioritária a quem tem 16 e 17 anos.</p>
+
+          <div class="vq-meta">
+            <p class="vq-meta__falta">Faltam <strong data-vq="falta">R$ 160.000</strong></p>
+            <div class="vq-barra" role="img" data-vq="barra-rotulo" aria-label="Meta do projeto">
+              <span class="vq-barra__seg vq-barra__seg--garantido" style="--f: 200"></span>
+              <span class="vq-barra__seg vq-barra__seg--outras" style="--f: 66"></span>
+              <span class="vq-barra__seg vq-barra__seg--vaquinha" style="--f: 160"><span class="vq-barra__fill" data-vq="fill"></span></span>
+            </div>
+            <ul class="vq-meta__legenda">
+              <li><i class="c-roxo"></i><span><strong>R$ 200 mil</strong> que um empresário vai doar ao projeto</span></li>
+              <li><i class="c-verde"></i><span><strong>R$ 66 mil</strong> de outras receitas</span></li>
+              <li><i class="c-laranja"></i><span><strong data-vq="arrecadado">R$ 0</strong> de <strong>R$ 160 mil</strong> da vaquinha</span></li>
+            </ul>
+            <p class="vq-meta__info"><span data-vq="apoiadores">Seja uma das primeiras pessoas a girar com a gente.</span> <span data-vq="atualizado"></span></p>
+          </div>
+
+          <div class="vq-ctas">
+            <a class="vq-btn vq-btn--laranja" href="#doar">Quero doar</a>
+            <a class="vq-btn vq-btn--linha" href="#investimento">Para onde vai o dinheiro</a>
+          </div>
+        </div>
+        <figure class="vq-hero__foto">
+          <img src="../../assets/fotos/f8-material-escolar.webp" alt="Mochila lilás aberta com cadernos, estojo laranja e lápis de cor" width="1122" height="1402">
+          <figcaption class="vq-selo"><strong>Desde 2016</strong><span>em São Paulo</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 1b. Filme do projeto: volta quando houver um filme aprovado pela ONG (CSS e JS da seção já prontos). -->
+
+    <!-- 2. Propósito -->
+    <section class="vq-proposito" aria-labelledby="vq-prop">
+      <div class="vq-wrap">
+        <p class="vq-eyebrow">Nosso propósito</p>
+        <h2 class="vq-frase" id="vq-prop">Preparar crianças e jovens acolhidos para uma transição segura à vida adulta e ao trabalho, <em>respeitando a história, as necessidades, os talentos e o tempo de cada um.</em></h2>
+        <p class="vq-sub">Um projeto integrado de desenvolvimento, cuidado e construção de futuro.</p>
+      </div>
+    </section>
+
+    <!-- 3. Método -->
+    <section class="vq-metodo" aria-labelledby="vq-met">
+      <div class="vq-wrap">
+        <p class="vq-eyebrow">Cada jovem, um caminho</p>
+        <h2 class="vq-h2" id="vq-met">O ponto de partida não é uma fórmula pronta. É conhecer cada jovem e construir com ele um percurso possível.</h2>
+        <p class="vq-sub">Esse percurso será construído com amor e muito profissionalismo por uma psicopedagoga.</p>
+        <ol class="vq-passos">
+          <li><span class="vq-passos__n">1</span><h3>Conhecer</h3><p class="vq-passos__t">Escuta e diagnóstico</p><p>Escolaridade, interesses, potencialidades, saúde, vínculos e momento de vida. Reunião com a escola e a equipe técnica para uma ampla sondagem.</p></li>
+          <li><span class="vq-passos__n">2</span><h3>Planejar</h3><p class="vq-passos__t">Plano individual</p><p>Metas e prioridades definidas de acordo com as necessidades e potencialidades de cada jovem.</p></li>
+          <li><span class="vq-passos__n">3</span><h3>Desenvolver</h3><p class="vq-passos__t">Percurso integrado</p><p>Ações combinadas dos quatro pilares, na intensidade adequada a cada trajetória.</p></li>
+          <li><span class="vq-passos__n">4</span><h3>Acompanhar</h3><p class="vq-passos__t">Reavaliação</p><p>Acompanhamento dos avanços e ajustes do caminho sempre que necessário.</p></li>
+        </ol>
+
+        <h3 class="vq-h3">Quatro pilares que se combinam conforme o perfil de cada jovem</h3>
+        <ul class="vq-pilares">
+          <li class="c-roxo"><strong>Educação</strong><span>Reconstrução da aprendizagem, alfabetização e qualificação.</span></li>
+          <li class="c-laranja"><strong>Socioemocional</strong><span>Autoestima, pertencimento, vínculos e perspectivas de futuro.</span></li>
+          <li class="c-verde"><strong>Saúde integral</strong><span>Cuidado com a saúde física e mental e acesso a especialidades.</span></li>
+          <li class="c-roxo"><strong>Trabalho e renda</strong><span>Orientação, formação e oportunidades profissionais.</span></li>
+        </ul>
+        <p class="vq-nota">Não são etapas iguais para todos: cada jovem acessa os apoios de que precisa, no seu momento.</p>
+
+        <aside class="vq-pessoa" aria-label="Quem conduz o projeto">
+          <p class="vq-pessoa__rotulo">A psicopedagoga</p>
+          <h3>Fernanda Di Pierro Santilli Bueno</h3>
+          <p>Pedagoga pela PUC-SP, com mais de 30 anos de atuação como professora e coordenadora pedagógica, e especialista em Psicopedagogia Clínica e Institucional pelo Instituto Sedes Sapientiae. Desde 2019 coordena, como voluntária, o programa de alfabetização para a profissionalização de jovens acolhidos na Ciranda para o Amanhã, conduzindo avaliações, sondagens e planos de intervenção.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. Do cuidado à autonomia -->
+    <section class="vq-autonomia" aria-labelledby="vq-aut">
+      <div class="vq-wrap vq-autonomia__grid">
+        <div>
+          <p class="vq-eyebrow">Do cuidado à autonomia</p>
+          <h2 class="vq-h2" id="vq-aut">Atenção prioritária: <em>jovens de 16 e 17 anos.</em></h2>
+          <p class="vq-sub">O piloto transforma o plano individual em ações concretas e oportunidades para cada trajetória.</p>
+          <p class="vq-sub">Construção de percursos emergenciais de preparação pedagógica, socioemocional e profissional para a transição após o acolhimento.</p>
+          <p class="vq-resultado"><strong>Resultado:</strong> jovens com mais aprendizagem, saúde, confiança, oportunidades e condições para construir seu próprio futuro.</p>
+          <p class="vq-nota">Projeto piloto nas duas Casas Lares Estrela do Amanhã: 20 acolhidos (número variável, conforme a dinâmica do abrigo).</p>
+        </div>
+        <ul class="vq-articular" aria-label="O que precisamos articular">
+          <li><strong>Rede de apoio</strong><span>Escolas, equipe técnica, profissionais de saúde, voluntários e parceiros.</span></li>
+          <li><strong>Oportunidades</strong><span>Cursos, experiências, Jovem Aprendiz, estágios e portas abertas nas empresas.</span></li>
+          <li><strong>Condições para aprender</strong><span>Acompanhamento individual, atividades no contraturno e ambiente acolhedor.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Investimento -->
+    <section class="vq-invest" id="investimento" aria-labelledby="vq-inv">
+      <div class="vq-wrap">
+        <p class="vq-eyebrow">O investimento</p>
+        <h2 class="vq-h2" id="vq-inv">R$ 433 mil para 2027. <em>Cada real com destino.</em></h2>
+
+        <div class="vq-orc">
+          <article class="vq-orc__bloco">
+            <header><h3>Projeto VOA · 2027</h3><strong>R$ 217.000</strong></header>
+            <ul data-orc>
+              <li data-v="100000"><span>Pedagoga: ampliação para 40 horas semanais</span><b>R$ 100.000</b></li>
+              <li data-v="77000"><span>Apoio socioemocional e saúde integrada para todos os acolhidos</span><b>R$ 77.000</b></li>
+              <li data-v="40000"><span>Contratação da psicopedagoga</span><b>R$ 40.000</b></li>
+            </ul>
+          </article>
+          <article class="vq-orc__bloco">
+            <header><h3>Manutenção da Ciranda em 2027</h3><strong>R$ 216.000</strong></header>
+            <ul data-orc>
+              <li data-v="74000"><span>Reforço escolar e alfabetização (16 acolhidos)</span><b>R$ 74.000</b></li>
+              <li data-v="66000"><span>Atendimentos médicos e psicológicos (21 acolhidos)</span><b>R$ 66.000</b></li>
+              <li data-v="61000"><span>Contabilidade, jurídico e certificações</span><b>R$ 61.000</b></li>
+              <li data-v="11000"><span>Cursos de capacitação (3 acolhidos)</span><b>R$ 11.000</b></li>
+              <li data-v="4000"><span>Custos operacionais</span><b>R$ 4.000</b></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="vq-fontes">
+          <h3>A meta: como chegamos aos recursos</h3>
+          <ul>
+            <li class="c-laranja vq-fontes__destaque"><b>R$ 160.000</b><span>Vaquinha online: nosso objetivo, e é aqui que você entra</span></li>
+            <li class="c-roxo"><b>R$ 200.000</b><span>Um empresário vai doar para o projeto</span></li>
+            <li class="c-verde"><b>R$ 66.000</b><span>Outras receitas orçadas: Altruísta e doações recorrentes</span></li>
+          </ul>
+          <p class="vq-praia"><strong>Se passarmos da meta com folga,</strong> vamos levar os acolhidos à praia de novo em janeiro de 2027!</p>
+        </div>
+        <p class="vq-impossivel">Vamos, novamente, transformar o aparentemente impossível <em>em realidade.</em></p>
+      </div>
+    </section>
+
+    <!-- 6. Doar -->
+    <section class="vq-doar" id="doar" aria-labelledby="vq-doar-title">
+      <div class="vq-wrap vq-doar__grid">
+        <div>
+          <p class="vq-eyebrow">Faça parte</p>
+          <h2 class="vq-h2" id="vq-doar-title">Toda doação <em>gira essa roda.</em></h2>
+          <p class="vq-sub">Doe qualquer valor por PIX, direto para a conta da Associação Ciranda para o Amanhã. Aponte a câmera do celular para o QR Code ou copie a chave.</p>
+          <p class="vq-sub vq-doar__mensal">Depois de doar, <a href="../../index.html#doe">deixe seu recado no site da Ciranda</a>: assim podemos agradecer.</p>
+        </div>
+
+        <div class="vq-cartao">
+          <h3>Doe por PIX</h3>
+          <div class="vq-pix vq-pix--so">
+            <figure class="vq-qr" aria-label="QR Code do PIX"><span class="vq-pendente">QR Code a receber da ONG</span></figure>
+            <div>
+              <p class="vq-dado"><span>Chave PIX (CNPJ)</span><strong class="vq-pendente" id="vq-pix">a confirmar com a ONG</strong></p>
+              <button class="vq-btn vq-btn--linha-escura" type="button" data-copiar="#vq-pix" disabled>Copiar chave</button>
+            </div>
+          </div>
+          <p class="vq-aviso">Antes de confirmar, confira no app do banco: o recebedor aparece como <strong>Associação Ciranda para o Amanhã</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Confiança -->
+    <section class="vq-ciranda" aria-labelledby="vq-cir">
+      <div class="vq-wrap">
+        <h2 class="vq-h2" id="vq-cir">Quem é a Ciranda</h2>
+        <p class="vq-sub">Desde 2016, a Associação Ciranda para o Amanhã cuida de crianças e jovens que vivem em abrigos de São Paulo. Em <span data-num="ano">2025</span>:</p>
+        <ul class="vq-numeros">
+          <li><b data-num="alfabetizacao">41</b><span>crianças e jovens no Projeto de Alfabetização</span></li>
+          <li><b data-num="psicoterapia">15</b><span>em psicoterapia</span></li>
+          <li><b data-num="cestas">1.443</b><span>cestas básicas entregues</span></li>
+          <li><b data-num="ovos">140</b><span>ovos de Páscoa doados</span></li>
+        </ul>
+        <div class="vq-ctas">
+          <a class="vq-btn vq-btn--linha-escura" href="../../index.html">Conhecer o site da Ciranda</a>
+          <a class="vq-btn vq-btn--linha-escura is-off" href="#doar" aria-disabled="true" title="Em breve">Prestação de contas da vaquinha (em breve)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vq-rodape">
+    <div class="vq-wrap">
+      <p>Associação Ciranda para o Amanhã · CNPJ 29.231.907/0001-09 · São Paulo – SP</p>
+      <p><a href="../../index.html">Site da Ciranda</a> · © <span data-ano-atual>2026</span></p>
+    </div>
+  </footer>
+
+  <a class="vq-btn vq-btn--laranja vq-flutuante" href="#doar" aria-hidden="true" tabindex="-1">Quero doar</a>
+
+  <script src="../../numeros.js?v=3"></script>
+  <script src="vaquinha.js?v=4"></script>
+</body>
+</html>
