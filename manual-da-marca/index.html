@@ -48,6 +48,10 @@
   .fonte dl { display: grid; grid-template-columns: 140px 1fr; gap: 6px 16px; font-size: 14px; margin: 0; }
   .fonte dt { font: 700 13px var(--display); letter-spacing: .04em; color: var(--tinta-suave); text-transform: uppercase; }
   .fonte dd { margin: 0; }
+  .baixar { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; background: var(--roxo); color: #fff; font: 600 14px var(--display); text-decoration: none; }
+  .baixar:hover { background: var(--roxo-escuro); }
+  .baixar__nota { display: block; margin-top: 6px; font-size: 13px; color: var(--tinta-suave); }
+  @media print { .baixar { background: none; color: var(--roxo); padding: 0; } .baixar::after { content: " (" attr(href) ")"; font: 400 12px var(--sans); } }
   table { width: 100%; border-collapse: collapse; font-size: 14px; background: #fff; border-radius: 14px; overflow: hidden; }
   th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linha); vertical-align: top; }
   th { font: 700 12px var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-suave); background: #F7F1E8; }
@@ -123,6 +127,7 @@
         <dt>Pesos</dt><dd>SemiBold (principal). Medium e Bold quando precisar de mais leveza ou mais peso.</dd>
         <dt>Arquivos</dt><dd><code>Familia tipográfica/Fredoka/estatica/</code> para Word, PowerPoint e Keynote (instalar os 3 arquivos .ttf).<br><code>Familia tipográfica/Fredoka/variavel/</code> para Figma, Adobe e web.</dd>
         <dt>Licença</dt><dd>SIL Open Font License (OFL): livre para qualquer uso, inclusive comercial e web.</dd>
+        <dt>Baixar</dt><dd><a class="baixar" href="https://fonts.google.com/specimen/Fredoka" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Baixar a Fredoka no Google Fonts</a><span class="baixar__nota">Na página, clique em “Get font” e depois em “Download all”. Abra o .zip e instale os arquivos .ttf.</span></dd>
         <dt>Por que Fredoka</dt><dd>Substitui a Altair (Zetafonts), que a Ciranda não tem licenciada. Tem o mesmo desenho arredondado e o "a" de uma volta só. <b>O logo continua como está</b> (as letras já estão em curvas); só não usar a Altair em peças novas.</dd>
       </dl>
     </div>
@@ -135,6 +140,7 @@
         <dt>Estilo</dt><dd><b>Fraunces Soft SemiBold</b> (eixo SOFT 100, que arredonda as serifas e conversa com o logo). Ênfase em <b><i>Medium Italic</i></b>, na cor laranja.</dd>
         <dt>Arquivos</dt><dd><code>Familia tipográfica/Fraunces/estatica/</code> para Word, PowerPoint e Keynote (instalar os 3 arquivos .ttf).<br><code>Familia tipográfica/Fraunces/variavel/</code> para Figma, Adobe e web.</dd>
         <dt>Licença</dt><dd>SIL Open Font License (OFL): livre para qualquer uso, inclusive comercial e web.</dd>
+        <dt>Baixar</dt><dd><a class="baixar" href="https://fonts.google.com/specimen/Fraunces" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Baixar a Fraunces no Google Fonts</a><span class="baixar__nota">Na página, clique em “Get font” e depois em “Download all”. Abra o .zip e instale os arquivos .ttf.</span></dd>
       </dl>
     </div>
 
@@ -146,6 +152,7 @@
         <dt>Pesos</dt><dd>Regular, Italic, Bold e ExtraBold.</dd>
         <dt>Arquivos</dt><dd><code>Familia tipográfica/Nunito Sans/estatica/</code> para Office (aparece como "Nunito Sans Ciranda").<br><code>Familia tipográfica/Nunito Sans/variavel/</code> para Figma, Adobe e web.</dd>
         <dt>Licença</dt><dd>SIL Open Font License (OFL): livre para qualquer uso.</dd>
+        <dt>Baixar</dt><dd><a class="baixar" href="https://fonts.google.com/specimen/Nunito+Sans" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Baixar a Nunito Sans no Google Fonts</a><span class="baixar__nota">Na página, clique em “Get font” e depois em “Download all”. Abra o .zip e instale os arquivos .ttf. No Word e no PowerPoint, a versão do Google aparece como “Nunito Sans”.</span></dd>
       </dl>
     </div>
 
