@@ -739,3 +739,11 @@ a.canal:focus-visible { outline: 3px solid var(--laranja); outline-offset: 2px; 
 .vira__dots i { width: 28px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.2); transition: background .3s; }
 .vira__dots i.on { background: var(--laranja); }
 .pix__mensal { margin: 20px 0 0; padding-top: 18px; border-top: 1px solid rgba(96,63,137,.15); }
+.pix__qr--ok { margin: 0; padding: 8px; background: #fff; border: 1px solid rgba(96,63,137,.18); }
+.pix__qr--ok img { display: block; width: 100%; height: auto; }
+.pix__cc { margin-top: 20px; padding: 14px 16px; border-radius: 14px; background: var(--creme, #fbf6ee); }
+.pix__cc .dado__rotulo { margin: 0 0 6px; }
+.pix__codigo { margin: 0 0 12px; font: 600 13px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--tinta); word-break: break-all; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pix__ted { margin-top: 10px; }
+.pix__ted a { color: var(--roxo); font-weight: 700; word-break: break-all; }
+@media (max-width: 700px) { .pix__qr--ok { width: 170px; } }

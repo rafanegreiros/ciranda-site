@@ -128,7 +128,7 @@
     b.addEventListener('click', async () => {
       const txt = alvo.tagName === 'DL'
         ? [...alvo.querySelectorAll('div')].map((d) => `${d.querySelector('dt').textContent}: ${d.querySelector('dd').textContent}`).join('\n')
-        : alvo.textContent.trim();
+        : (alvo.dataset.texto || alvo.textContent.trim());
       try { await navigator.clipboard.writeText(txt); } catch (e) { return; }
       const rot = b.querySelector('span'); const antes = rot.textContent;
       b.classList.add('is-copiado'); rot.textContent = 'Copiado!';

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,100;1,9..144,400..800,100&family=Nunito+Sans:opsz,wght@6..12,400..800&family=Fredoka:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="vaquinha.css?v=10">
+  <link rel="stylesheet" href="vaquinha.css?v=11">
 </head>
 <body>
   <a class="skip" href="#meta">Pular para o conteúdo</a>
@@ -186,20 +186,26 @@
         <div>
           <p class="vq-eyebrow">Faça parte</p>
           <h2 class="vq-h2" id="vq-doar-title">Toda doação <em>gira essa roda.</em></h2>
-          <p class="vq-sub">Doe qualquer valor por PIX, direto para a conta da Associação Ciranda para o Amanhã. Aponte a câmera do celular para o QR Code ou copie a chave.</p>
+          <p class="vq-sub">Doe qualquer valor por PIX, direto para a conta da Associação Ciranda para o Amanhã. Aponte a câmera para o QR Code, use o PIX copia e cola ou copie a chave.</p>
           <p class="vq-sub vq-doar__mensal">Depois de doar, <a href="../../index.html#doe">deixe seu recado no site da Ciranda</a>: assim podemos agradecer.</p>
         </div>
 
         <div class="vq-cartao">
           <h3>Doe por PIX</h3>
           <div class="vq-pix vq-pix--so">
-            <figure class="vq-qr" aria-label="QR Code do PIX"><span class="vq-pendente">QR Code a receber da ONG</span></figure>
+            <figure class="vq-qr vq-qr--ok"><img src="assets/pix-qr.svg" alt="QR Code do PIX da Associação Ciranda para o Amanhã" width="160" height="160"></figure>
             <div>
-              <p class="vq-dado"><span>Chave PIX (CNPJ)</span><strong class="vq-pendente" id="vq-pix">a confirmar com a ONG</strong></p>
-              <button class="vq-btn vq-btn--linha-escura" type="button" data-copiar="#vq-pix" disabled>Copiar chave</button>
+              <p class="vq-dado"><span>Chave PIX (CNPJ)</span><strong id="vq-pix" data-texto="26767379000153">26.767.379/0001-53</strong></p>
+              <button class="vq-btn vq-btn--linha-escura" type="button" data-copiar="#vq-pix">Copiar chave</button>
             </div>
           </div>
-          <p class="vq-aviso">Antes de confirmar, confira no app do banco: o recebedor aparece como <strong>Associação Ciranda para o Amanhã</strong>.</p>
+          <div class="vq-cc">
+            <p class="vq-dado"><span>PIX copia e cola</span></p>
+            <p class="vq-codigo" id="vq-copia">00020126360014BR.GOV.BCB.PIX0114267673790001535204000053039865802BR5925ASSOC CIRANDA PARA O AMAN6009SAO PAULO622605227ZlrQdFyYcQsVYSdlqpxhB6304A81E</p>
+            <button class="vq-btn vq-btn--laranja" type="button" data-copiar="#vq-copia">Copiar código PIX</button>
+          </div>
+          <p class="vq-aviso">No celular, copie o código e cole no app do seu banco, na opção PIX copia e cola. Antes de confirmar, confira o recebedor: <strong>Associação Ciranda para o Amanhã</strong>, CNPJ 26.767.379/0001-53, banco Itaú.</p>
+          <p class="vq-aviso">Prefere transferência? Itaú · Ag. 0454 · C/C 05166-5. Dúvidas: <a href="mailto:tesouraria@cirandaparaoamanha.org.br">tesouraria@cirandaparaoamanha.org.br</a></p>
         </div>
       </div>
     </section>
@@ -225,7 +231,8 @@
 
   <footer class="vq-rodape">
     <div class="vq-wrap">
-      <p>Associação Ciranda para o Amanhã · CNPJ 29.231.907/0001-09 · São Paulo – SP</p>
+      <p>Associação Ciranda para o Amanhã · CNPJ 26.767.379/0001-53 · Rua Coronel Melo de Oliveira, 1121, Pompeia, São Paulo – SP</p>
+      <p><a href="mailto:contato@cirandaparaoamanha.org.br">contato@cirandaparaoamanha.org.br</a> · <a href="https://wa.me/5511917824311" target="_blank" rel="noopener">WhatsApp (só mensagens)</a> · <a href="https://www.instagram.com/cirandaparaoamanha/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/cirandaparaoamanha" target="_blank" rel="noopener">Facebook</a></p>
       <p><a href="../../index.html">Site da Ciranda</a> · © <span data-ano-atual>2026</span></p>
     </div>
   </footer>
@@ -233,6 +240,6 @@
   <a class="vq-btn vq-btn--laranja vq-flutuante" href="#doar" aria-hidden="true" tabindex="-1">Quero doar</a>
 
   <script src="../../numeros.js?v=3"></script>
-  <script src="vaquinha.js?v=5"></script>
+  <script src="vaquinha.js?v=6"></script>
 </body>
 </html>

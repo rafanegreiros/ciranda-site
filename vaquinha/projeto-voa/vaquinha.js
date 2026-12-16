@@ -61,7 +61,7 @@
     const alvo = document.querySelector(b.dataset.copiar);
     if (!alvo.classList.contains('vq-pendente')) b.disabled = false;
     b.addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(alvo.textContent.trim()); } catch (e) { return; }
+      try { await navigator.clipboard.writeText(alvo.dataset.texto || alvo.textContent.trim()); } catch (e) { return; }
       const antes = b.textContent; b.textContent = 'Copiado!';
       setTimeout(() => { b.textContent = antes; }, 2200);
     });
