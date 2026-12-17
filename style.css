@@ -747,3 +747,31 @@ a.canal:focus-visible { outline: 3px solid var(--laranja); outline-offset: 2px; 
 .pix__ted { margin-top: 10px; }
 .pix__ted a { color: var(--roxo); font-weight: 700; word-break: break-all; }
 @media (max-width: 700px) { .pix__qr--ok { width: 170px; } }
+
+/* Nossa origem: texto de abertura e duas fotos com legenda */
+.quem__title--lead { font-size: clamp(26px, 2.6vw, 38px); line-height: 1.22; }
+.quem__title--lead em { display: inline; }
+.quem__text + .quem__text { margin-top: 16px; }
+.quem__text strong { color: var(--roxo); }
+.quem__media--duas { display: grid; gap: 22px; max-width: 500px; margin-bottom: 0; }
+.origem-foto { margin: 0; }
+.origem-foto .foto { border-radius: 22px; }
+.origem-foto--2 { margin-left: clamp(0px, 4vw, 56px); }
+.origem-foto--1 { margin-right: clamp(0px, 4vw, 56px); }
+.origem-foto figcaption { margin-top: 10px; font-family: var(--display); font-weight: 600; font-size: 15px; line-height: 1.35; color: var(--roxo-escuro); }
+.origem-foto figcaption span { font-family: var(--sans); font-weight: 600; color: var(--tinta-suave); }
+@media (max-width: 900px) {
+  .quem__media--duas .foto { --ar: 3/2; }
+  .origem-foto--1, .origem-foto--2 { margin: 0; }
+}
+
+/* Impacto: lista "Também em" */
+.impacto__sub { margin: clamp(40px, 6vh, 64px) 0 18px; font-family: var(--display); font-weight: 600; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--roxo); }
+.impacto__mais { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.impacto__mais li { display: flex; gap: 14px; align-items: baseline; padding: 16px 18px; border-radius: 18px; background: #fff; border: 1px solid rgba(96,63,137,.12); font-size: 15.5px; line-height: 1.45; color: var(--tinta-suave); }
+.impacto__mais b { flex: none; min-width: 1.3em; font-family: var(--serif); font-weight: 700; font-variation-settings: "SOFT" 100, "opsz" 144; font-size: 30px; line-height: 1; color: var(--roxo); }
+.impacto__mais li:nth-child(8) { grid-column: span 2; }
+.impacto__mais li.impacto__mais--txt { grid-column: 1 / -1; }
+.impacto__mais strong { color: var(--roxo-escuro); font-weight: 700; }
+@media (max-width: 1000px) { .impacto__mais { grid-template-columns: repeat(2, minmax(0, 1fr)); } .impacto__mais li:nth-child(8) { grid-column: auto; } }
+@media (max-width: 600px) { .impacto__mais { grid-template-columns: minmax(0, 1fr); gap: 10px; } .impacto__mais li { padding: 14px 16px; } }

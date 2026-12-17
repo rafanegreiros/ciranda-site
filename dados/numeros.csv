@@ -1,9 +1,16 @@
 chave,valor,o que é
-ano,2025,Ano a que os números se referem
-alfabetizacao,41,Crianças e jovens no Projeto de Alfabetização
-cursos,2,Jovens em cursos complementares
-psicoterapia,15,Crianças e jovens em psicoterapia
-saude,4,Atendidos com apoio à saúde
-cestas,1443,Cestas básicas entregues (24 itens cada)
-ovos,140,Ovos de Páscoa doados
-instituicoes,25,Instituições parceiras apoiadas
+ano,2026,Ano a que os números se referem
+alfabetizacao,16,Assistidos no Projeto de Alfabetização
+psicoterapia,21,Assistidos em psicoterapia
+cestas,1740,Cestas básicas entregues às instituições parceiras (24 itens cada)
+pascoa,1177,Sorrisos de chocolate na Páscoa (Impacto)
+pascoa_criancas,1777,Crianças contempladas na Páscoa (cartão Páscoa)
+abrigos,25,Abrigos parceiros
+instituicoes_vulnerabilidade,5,Instituições parceiras que atuam em regiões de vulnerabilidade social
+universitarias,2,Universitárias com apoio e mentoria
+cursos_profissionalizantes,3,Cursos profissionalizantes
+proa,1,Curso de formação para o primeiro emprego (Instituto PROA)
+cursos_complementares,2,Cursos complementares (Kumon e Cursinho Poli)
+psiquiatra,5,Consultas com psiquiatra
+ortodontia,2,Panorâmicas ortodônticas
+ceci_jaragua,40,Crianças do Ceci Jaraguá no evento lúdico

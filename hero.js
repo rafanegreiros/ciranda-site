@@ -377,9 +377,9 @@
     y: 40, opacity: 0, stagger: 0.12, duration: 1, ease: 'power3.out',
     scrollTrigger: { trigger: '.quem', start: 'top 70%' },
   });
-  gsap.from('.quem__ano > *', {
-    yPercent: 40, opacity: 0, stagger: 0.1, duration: 1.1, ease: 'power3.out',
-    scrollTrigger: { trigger: '.quem__ano', start: 'top 80%' },
+  gsap.from('.origem-foto', {
+    y: 50, opacity: 0, stagger: 0.18, duration: 1.1, ease: 'power3.out',
+    scrollTrigger: { trigger: '.quem__media', start: 'top 80%' },
   });
   gsap.from('.quem__card', {
     y: 60, opacity: 0, stagger: 0.15, duration: 1, ease: 'power3.out',
