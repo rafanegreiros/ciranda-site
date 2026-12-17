@@ -76,7 +76,8 @@ img { max-width: 100%; display: block; }
 .vq-meta__falta strong { display: block; font-family: var(--serif); font-weight: 700; font-variation-settings: "SOFT" 100, "opsz" 144; font-size: clamp(40px, 4.6vw, 60px); line-height: 1; color: var(--roxo-escuro); font-variant-numeric: tabular-nums; }
 .vq-barra { display: flex; gap: 4px; height: 18px; }
 .vq-barra__seg { flex: var(--f) 1 0; border-radius: 6px; }
-.vq-barra__seg--garantido { background: var(--roxo); }
+.vq-barra__seg--empresario { background: repeating-linear-gradient(135deg, #d9cbe8 0 8px, #cbb9df 8px 16px); box-shadow: inset 0 0 0 2px var(--roxo); transition: background .6s; }
+.vq-barra__seg--empresario.is-liberado { background: var(--roxo); }
 .vq-barra__seg--outras { background: var(--verde); }
 .vq-barra__seg--vaquinha { position: relative; overflow: hidden; background: repeating-linear-gradient(135deg, #fbe3cb 0 8px, #f8d7b6 8px 16px); }
 .vq-barra__fill { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--laranja); border-radius: 6px; transition: width 1.6s cubic-bezier(.2,.8,.2,1); }
@@ -84,6 +85,9 @@ img { max-width: 100%; display: block; }
 .vq-meta__legenda li { display: flex; gap: 10px; align-items: baseline; }
 .vq-meta__legenda i { flex: none; width: 12px; height: 12px; border-radius: 4px; background: var(--c); transform: translateY(1px); }
 .vq-meta__legenda strong { color: var(--tinta); }
+.vq-meta__bonus { margin: -4px 0 14px; padding: 10px 14px; border-radius: 12px; background: #efe7f7; font-size: 15px; line-height: 1.45; color: var(--roxo-escuro); }
+.vq-meta__bonus strong { color: var(--roxo); }
+.vq-doar__bonus { font-weight: 700; color: var(--roxo); }
 .vq-meta__info { margin: 14px 0 0; font-size: 14.5px; color: var(--tinta-suave); }
 
 /* 1b. filme */

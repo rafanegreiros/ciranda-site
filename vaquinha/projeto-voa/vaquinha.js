@@ -17,7 +17,9 @@
     $('arrecadado').textContent = reais(arrecadado);
     const pct = (arrecadado / META) * 100;
     requestAnimationFrame(() => { $('fill').style.width = `${pct}%`; });
-    $('barra-rotulo').setAttribute('aria-label', `Recursos do Projeto VOA: R$ 200 mil de um empresário, R$ 73 mil de outras receitas e ${reais(arrecadado)} de R$ 160 mil arrecadados na vaquinha`);
+    // a parte do empresário só fica cheia quando a vaquinha bate a meta
+    $('seg-empresario').classList.toggle('is-liberado', arrecadado >= META);
+    $('barra-rotulo').setAttribute('aria-label', `Recursos do Projeto VOA: ${reais(arrecadado)} de R$ 160 mil arrecadados na vaquinha; ao bater a meta, R$ 200 mil de um empresário; e R$ 73 mil de outras receitas`);
     $('apoiadores').textContent = apoiadores
       ? `${apoiadores.toLocaleString('pt-BR')} ${apoiadores === 1 ? 'doação recebida' : 'doações recebidas'}.`
       : 'Seja uma das primeiras pessoas a girar com a gente.';

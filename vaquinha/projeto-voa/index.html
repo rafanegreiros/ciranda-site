@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,100;1,9..144,400..800,100&family=Nunito+Sans:opsz,wght@6..12,400..800&family=Fredoka:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="vaquinha.css?v=13">
+  <link rel="stylesheet" href="vaquinha.css?v=14">
 </head>
 <body>
   <a class="skip" href="#meta">Pular para o conteúdo</a>
@@ -37,13 +37,14 @@
 
           <div class="vq-meta">
             <p class="vq-meta__falta">Faltam <strong data-vq="falta">R$ 160.000</strong></p>
+            <p class="vq-meta__bonus"><strong>Bateu os R$ 160 mil, um empresário doa mais R$ 200 mil</strong> ao Projeto VOA.</p>
             <div class="vq-barra" role="img" data-vq="barra-rotulo" aria-label="Meta do projeto">
-              <span class="vq-barra__seg vq-barra__seg--garantido" style="--f: 200"></span>
+              <span class="vq-barra__seg vq-barra__seg--empresario" data-vq="seg-empresario" style="--f: 200"></span>
               <span class="vq-barra__seg vq-barra__seg--outras" style="--f: 73"></span>
               <span class="vq-barra__seg vq-barra__seg--vaquinha" style="--f: 160"><span class="vq-barra__fill" data-vq="fill"></span></span>
             </div>
             <ul class="vq-meta__legenda">
-              <li><i class="c-roxo"></i><span><strong>R$ 200 mil</strong> que um empresário vai doar ao projeto</span></li>
+              <li><i class="c-roxo"></i><span><strong>R$ 200 mil</strong> que um empresário doa quando a vaquinha chegar aos R$ 160 mil</span></li>
               <li><i class="c-verde"></i><span><strong>R$ 73 mil</strong> de outras receitas</span></li>
               <li><i class="c-laranja"></i><span><strong data-vq="arrecadado">R$ 0</strong> de <strong>R$ 160 mil</strong> da vaquinha</span></li>
             </ul>
@@ -171,7 +172,7 @@
           <h3>A meta: como chegamos aos recursos</h3>
           <ul>
             <li class="c-laranja vq-fontes__destaque"><b>R$ 160.000</b><span>Vaquinha online: nosso objetivo, e é aqui que você entra</span></li>
-            <li class="c-roxo"><b>R$ 200.000</b><span>Um empresário vai doar para o projeto</span></li>
+            <li class="c-roxo"><b>R$ 200.000</b><span>Atingida a meta da vaquinha, um empresário doa este valor ao projeto</span></li>
             <li class="c-verde"><b>R$ 73.000</b><span>Outras receitas orçadas: Altruísta e doações recorrentes</span></li>
           </ul>
           <p class="vq-praia"><strong>O que passar da meta</strong> vai para um novo passeio à praia com os acolhidos, se possível em janeiro de 2027!</p>
@@ -190,6 +191,7 @@
         <div>
           <p class="vq-eyebrow">Faça parte</p>
           <h2 class="vq-h2" id="vq-doar-title">Toda doação <em>gira essa roda.</em></h2>
+          <p class="vq-sub vq-doar__bonus">Quando a vaquinha chegar aos R$ 160 mil, um empresário doa mais R$ 200 mil ao projeto. Cada doação aproxima esse dia.</p>
           <p class="vq-sub">Doe qualquer valor por PIX, direto para a conta da Associação Ciranda para o Amanhã. Aponte a câmera para o QR Code, use o PIX copia e cola ou copie a chave.</p>
           <p class="vq-sub vq-doar__mensal">Depois de doar, <a href="../../index.html#doe">deixe seu recado no site da Ciranda</a>: assim podemos agradecer.</p>
         </div>
@@ -244,6 +246,6 @@
   <a class="vq-btn vq-btn--laranja vq-flutuante" href="#doar" aria-hidden="true" tabindex="-1">Quero doar</a>
 
   <script src="../../numeros.js?v=3"></script>
-  <script src="vaquinha.js?v=7"></script>
+  <script src="vaquinha.js?v=8"></script>
 </body>
 </html>
