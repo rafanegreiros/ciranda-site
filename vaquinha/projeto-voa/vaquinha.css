@@ -162,6 +162,9 @@ img { max-width: 100%; display: block; }
 
 .vq-praia { margin: 18px 0 0; padding: 16px 20px; border-radius: 16px; background: rgba(255,255,255,.08); border: 1px dashed rgba(241,160,83,.7); font-size: 16px; color: rgba(255,255,255,.9); }
 .vq-praia strong { color: var(--laranja); }
+.vq-fontes__notas { margin: 14px 0 0; font-size: 14.5px; line-height: 1.55; color: rgba(255,255,255,.75); }
+.vq-fontes__notas p { margin: 0; }
+.vq-fontes__notas p + p { margin-top: 4px; }
 .vq-impossivel { margin: clamp(28px, 4vh, 40px) 0 0; font-family: var(--serif); font-weight: 600; font-variation-settings: "SOFT" 100, "opsz" 144; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.15; color: var(--roxo-escuro); text-align: center; text-wrap: balance; }
 .vq-impossivel em { font-style: italic; font-weight: 500; color: var(--laranja); }
 
