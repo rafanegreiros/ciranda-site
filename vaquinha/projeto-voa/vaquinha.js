@@ -1,4 +1,4 @@
-/* Vaquinha · Projeto VOA
+/* Vaquinha · Projeto VOA e continuidade das ações da Ciranda
    O valor arrecadado vem de dados/vaquinha.csv (depois, de uma planilha publicada).
    #exemplo mostra valores fictícios, sinalizados com uma faixa. */
 (() => {
@@ -19,7 +19,7 @@
     requestAnimationFrame(() => { $('fill').style.width = `${pct}%`; });
     // a parte do empresário só fica cheia quando a vaquinha bate a meta
     $('seg-empresario').classList.toggle('is-liberado', arrecadado >= META);
-    $('barra-rotulo').setAttribute('aria-label', `Recursos do Projeto VOA: ${reais(arrecadado)} de R$ 160 mil arrecadados na vaquinha; ao bater a meta, R$ 200 mil de um empresário; e R$ 73 mil de outras receitas`);
+    $('barra-rotulo').setAttribute('aria-label', `Recursos para o Projeto VOA e a continuidade das ações da Ciranda: ${reais(arrecadado)} de R$ 160 mil arrecadados na vaquinha; ao bater a meta, R$ 200 mil de um empresário; e R$ 73 mil de outras receitas`);
     $('apoiadores').textContent = apoiadores
       ? `${apoiadores.toLocaleString('pt-BR')} ${apoiadores === 1 ? 'doação recebida' : 'doações recebidas'}.`
       : 'Seja uma das primeiras pessoas a girar com a gente.';
@@ -43,18 +43,6 @@
   };
   carregar();
   window.addEventListener('hashchange', () => { if (location.hash === '#exemplo' || location.hash === '#meta') carregar(); });
-
-  // orçamento: cada linha ganha uma barrinha proporcional ao maior item do bloco, ao aparecer na tela
-  const blocos = document.querySelectorAll('[data-orc]');
-  const encher = (ul) => {
-    const itens = [...ul.children];
-    const maior = Math.max(...itens.map((li) => Number(li.dataset.v)));
-    itens.forEach((li) => li.style.setProperty('--p', `${(Number(li.dataset.v) / maior) * 100}%`));
-  };
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { encher(e.target); io.unobserve(e.target); } }), { threshold: 0.3 });
-    blocos.forEach((b) => io.observe(b));
-  } else blocos.forEach(encher);
 
   document.addEventListener('click', (e) => { if (e.target.closest('a[aria-disabled="true"]')) e.preventDefault(); });
 

@@ -422,32 +422,6 @@ a { color: inherit; }
   .presenca__intro { flex-basis: 84vw; }
 }
 
-/* Impacto: contadores */
-.impacto { position: relative; overflow: hidden; padding: clamp(96px, 14vh, 160px) 0; background: var(--creme); }
-.impacto__blob { width: clamp(200px, 26vw, 380px); left: -9vw; bottom: -8vw; opacity: .35; }
-.impacto__title {
-  margin: 0; max-width: 18ch; font-family: var(--serif); font-weight: 600; font-variation-settings: "SOFT" 100, "opsz" 144;
-  font-size: clamp(36px, 5.2vw, 72px); line-height: 1.04; letter-spacing: -.02em; color: var(--roxo-escuro);
-}
-.impacto__title em { font-style: italic; font-weight: 500; color: var(--laranja); }
-.impacto__grid { list-style: none; margin: clamp(56px, 9vh, 96px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: clamp(24px, 4vw, 64px); row-gap: clamp(40px, 6vh, 64px); }
-.impacto__item { display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 3px solid var(--cor); }
-.impacto__item--roxo { --cor: var(--roxo); }
-.impacto__item--laranja { --cor: var(--laranja); }
-.impacto__item--verde { --cor: var(--verde); }
-.impacto__num {
-  font-family: var(--serif); font-weight: 700; font-variation-settings: "SOFT" 100, "opsz" 144;
-  font-size: clamp(56px, 7vw, 104px); line-height: .95; letter-spacing: -.03em; color: var(--roxo);
-  font-variant-numeric: tabular-nums;
-}
-.impacto__item--laranja .impacto__num { color: #d9822f; }
-.impacto__item--verde .impacto__num { color: #4f9688; }
-.impacto__label { max-width: 26ch; font-size: clamp(16px, 1.3vw, 19px); color: var(--tinta-suave); }
-.impacto__nota { margin: clamp(48px, 7vh, 72px) 0 0; font-size: 16px; color: var(--tinta-suave); }
-.impacto__nota strong { color: var(--roxo-escuro); }
-@media (max-width: 900px) { .impacto__grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 520px) { .impacto__grid { grid-template-columns: 1fr; } }
-
 /* Vozes da Ciranda: depoimentos em vídeo vertical */
 .vozes { position: relative; padding: clamp(96px, 14vh, 160px) 0; background: var(--roxo-escuro); color: #fff; overflow: hidden; }
 .vozes .eyebrow { color: var(--laranja); }
@@ -573,6 +547,7 @@ body.video-aberto { overflow: hidden; }
 .bloco { padding: clamp(22px, 2.4vw, 32px); border-radius: 24px; background: #fff; box-shadow: 0 20px 50px -30px rgba(43,26,66,.35); }
 .bloco__titulo { margin: 0 0 18px; font-family: var(--display); font-size: 22px; color: var(--roxo-escuro); }
 .bloco__txt { margin: -6px 0 20px; font-size: 16px; color: var(--tinta-suave); }
+.bloco__aviso a { color: var(--roxo); font-weight: 700; word-break: break-word; }
 .bloco__aviso { margin: 16px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--tinta-suave); }
 .pix { display: grid; grid-template-columns: 150px 1fr; gap: 22px; align-items: start; }
 .pix__qr { width: 150px; border-radius: 16px; }
@@ -588,23 +563,7 @@ body.video-aberto { overflow: hidden; }
 .btn--copiar:disabled { opacity: .45; cursor: not-allowed; transform: none; }
 .btn--copiar.is-copiado { background: var(--verde); border-color: var(--verde); color: var(--roxo-escuro); }
 
-.form [hidden], .painel[hidden] { display: none !important; }
-.form { display: flex; flex-direction: column; gap: 14px; }
-.campo { display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 700; color: var(--tinta); }
-.campo em { font-weight: 400; font-style: normal; color: var(--tinta-suave); }
-.campo input, .campo textarea, .campo select {
-  width: 100%; min-height: 48px; padding: 12px 14px; border: 1.5px solid #ddd3e6; border-radius: 14px; background: var(--creme);
-  font: inherit; font-weight: 400; font-size: 16px; color: var(--tinta); transition: border-color .2s, box-shadow .2s;
-}
-.campo textarea { resize: vertical; min-height: 96px; }
-.campo input:focus, .campo textarea:focus, .campo select:focus { outline: none; border-color: var(--roxo); box-shadow: 0 0 0 4px rgba(96,63,137,.15); }
-.campo .is-erro, .check.is-erro { border-color: #c0392b; }
-.check { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.45; color: var(--tinta-suave); cursor: pointer; }
-.check input { width: 20px; height: 20px; margin: 1px 0 0; flex: none; accent-color: var(--roxo); }
-.check a { color: var(--roxo); }
-.check.is-erro span { color: #c0392b; }
-.form .btn--primary { align-self: flex-start; margin-top: 6px; }
-.form__ok { margin: 4px 0 0; padding: 14px 16px; border-radius: 14px; background: rgba(136,191,181,.25); font-weight: 700; color: var(--roxo-escuro); }
+.painel[hidden] { display: none !important; }
 
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
 .tags li { padding: 8px 16px; border-radius: 999px; background: rgba(96,63,137,.1); font-weight: 700; font-size: 15px; color: var(--roxo); }
@@ -687,8 +646,6 @@ a.canal:focus-visible { outline: 3px solid var(--laranja); outline-offset: 2px; 
 .canal strong { font-family: var(--display); font-size: 17px; }
 .canal > span:last-child > span { font-size: 15.5px; color: rgba(255,255,255,.78); }
 .contato .is-pendente { color: #ffd2a6 !important; }
-.contato__form { color: var(--tinta); }
-.form__duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 
 /* Rodapé */
 .rodape { padding: clamp(56px, 8vh, 80px) 0 32px; background: var(--roxo-escuro); color: rgba(255,255,255,.78); }
@@ -705,9 +662,9 @@ a.canal:focus-visible { outline: 3px solid var(--laranja); outline-offset: 2px; 
   .rodape__grid { grid-template-columns: 1fr; justify-items: start; }
   .rodape__menu { justify-content: flex-start; }
 }
-@media (max-width: 520px) { .form__duo { grid-template-columns: 1fr; } .rodape__base { flex-direction: column; } }
+@media (max-width: 520px) { .rodape__base { flex-direction: column; } }
 
-/* Como ajudar: "Sua doação vira..." com os números reais da Ciranda */
+/* Como ajudar: "Sua doação vira..." */
 .vira { position: relative; background: var(--roxo-escuro); color: #fff; overflow: hidden; }
 .vira__pin { position: relative; min-height: 100vh; display: flex; align-items: center; padding: clamp(96px, 14vh, 160px) 0; }
 .vira__blob { position: absolute; pointer-events: none; opacity: .9; }
@@ -735,10 +692,9 @@ a.canal:focus-visible { outline: 3px solid var(--laranja); outline-offset: 2px; 
 .vira.is-anim .vira__item { position: absolute; inset: 0 0 auto 0; margin: 0; }
 .vira.is-anim .vira__list { overflow: hidden; padding-left: .08em; margin-left: -.08em; }
 .vira.is-anim .vira__dots { display: flex; gap: 10px; margin-top: 40px; }
-.vira__ano { margin: 14px 0 0; font-size: 13px; letter-spacing: .04em; color: rgba(255,255,255,.55); }
 .vira__dots i { width: 28px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.2); transition: background .3s; }
 .vira__dots i.on { background: var(--laranja); }
-.pix__mensal { margin: 20px 0 0; padding-top: 18px; border-top: 1px solid rgba(96,63,137,.15); }
+.pix__mensal { margin: 28px 0 0; padding-top: 18px; border-top: 1px solid rgba(96,63,137,.15); }
 .pix__qr--ok { margin: 0; padding: 8px; background: #fff; border: 1px solid rgba(96,63,137,.18); }
 .pix__qr--ok img { display: block; width: 100%; height: auto; }
 .pix__cc { margin-top: 20px; padding: 14px 16px; border-radius: 14px; background: var(--creme, #fbf6ee); }
@@ -764,14 +720,3 @@ a.canal:focus-visible { outline: 3px solid var(--laranja); outline-offset: 2px; 
   .quem__media--duas .foto { --ar: 3/2; }
   .origem-foto--1, .origem-foto--2 { margin: 0; }
 }
-
-/* Impacto: lista "Também em" */
-.impacto__sub { margin: clamp(40px, 6vh, 64px) 0 18px; font-family: var(--display); font-weight: 600; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--roxo); }
-.impacto__mais { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.impacto__mais li { display: flex; gap: 14px; align-items: baseline; padding: 16px 18px; border-radius: 18px; background: #fff; border: 1px solid rgba(96,63,137,.12); font-size: 15.5px; line-height: 1.45; color: var(--tinta-suave); }
-.impacto__mais b { flex: none; min-width: 1.3em; font-family: var(--serif); font-weight: 700; font-variation-settings: "SOFT" 100, "opsz" 144; font-size: 30px; line-height: 1; color: var(--roxo); }
-.impacto__mais li:nth-child(8) { grid-column: span 2; }
-.impacto__mais li.impacto__mais--txt { grid-column: 1 / -1; }
-.impacto__mais strong { color: var(--roxo-escuro); font-weight: 700; }
-@media (max-width: 1000px) { .impacto__mais { grid-template-columns: repeat(2, minmax(0, 1fr)); } .impacto__mais li:nth-child(8) { grid-column: auto; } }
-@media (max-width: 600px) { .impacto__mais { grid-template-columns: minmax(0, 1fr); gap: 10px; } .impacto__mais li { padding: 14px 16px; } }

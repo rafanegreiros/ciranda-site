@@ -115,12 +115,6 @@
   // Ano do rodapé sempre atual
   document.querySelectorAll('[data-ano-atual]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
-  // "Fale com a gente" das empresas já escolhe "Parceria" no formulário de contato
-  document.querySelectorAll('a[data-assunto]').forEach((a) => a.addEventListener('click', () => {
-    const sel = document.querySelector('form[data-form="contato"] select[name="assunto"]');
-    if (sel) sel.value = a.dataset.assunto;
-  }));
-
   // Botões "Copiar": só ficam ativos quando os dados reais da ONG estiverem no lugar
   document.querySelectorAll('[data-copiar]').forEach((b) => {
     const alvo = document.querySelector(b.dataset.copiar);
@@ -134,25 +128,6 @@
       b.classList.add('is-copiado'); rot.textContent = 'Copiado!';
       setTimeout(() => { b.classList.remove('is-copiado'); rot.textContent = antes; }, 2200);
     });
-  });
-
-  // Formulários: validação simples. O envio por e-mail para a ONG entra na publicação.
-  document.querySelectorAll('form[data-form]').forEach((f) => {
-    f.addEventListener('submit', (e) => {
-      e.preventDefault();
-      let ok = true;
-      f.querySelectorAll('[required]').forEach((c) => {
-        const vazio = c.type === 'checkbox' ? !c.checked : !c.value.trim();
-        (c.type === 'checkbox' ? c.closest('.check') : c).classList.toggle('is-erro', vazio);
-        if (vazio && ok) { c.focus(); ok = false; }
-      });
-      if (!ok) return;
-      // TODO publicação: enviar para o e-mail da ONG (Formspree ou formulário da Hostinger)
-      f.querySelectorAll('.campo, .check, button[type="submit"]').forEach((el) => { el.hidden = true; });
-      f.querySelector('.form__ok').hidden = false;
-      if (window.ScrollTrigger) ScrollTrigger.refresh();
-    });
-    f.addEventListener('input', (e) => { (e.target.type === 'checkbox' ? e.target.closest('.check') : e.target).classList.remove('is-erro'); });
   });
 
   // Vozes da Ciranda: prévia sem som no hover (só com mouse) e vídeo completo em tela cheia no clique
@@ -454,32 +429,6 @@
     });
   }
 
-  // Impacto: os números contam do zero até o valor quando entram na tela
-  if (document.querySelector('.impacto')) {
-    gsap.from('.impacto .eyebrow, .impacto__title', {
-      y: 40, opacity: 0, stagger: 0.12, duration: 1, ease: 'power3.out',
-      scrollTrigger: { trigger: '.impacto', start: 'top 70%' },
-    });
-    gsap.from('.impacto__item', {
-      y: 40, opacity: 0, stagger: 0.1, duration: 0.9, ease: 'power3.out',
-      scrollTrigger: { trigger: '.impacto__grid', start: 'top 80%' },
-    });
-    document.querySelectorAll('[data-contar]').forEach((el, i) => {
-      ScrollTrigger.create({
-        trigger: '.impacto__grid', start: 'top 80%', once: true,
-        onEnter: () => {
-          // lê o valor na hora (a planilha já pode ter atualizado o número)
-          const final = Number(el.textContent.replace(/\D/g, '')) || 0;
-          const obj = { v: 0 };
-          gsap.to(obj, {
-            v: final, duration: 1.8, delay: 0.15 + i * 0.1, ease: 'power2.out',
-            onUpdate: () => { el.textContent = Math.round(obj.v).toLocaleString('pt-BR'); },
-          });
-        },
-      });
-    });
-  }
-
   // Vozes: prévia muda ao passar o mouse; clique abre o depoimento completo com som
   const vozes = document.querySelector('.vozes');
   if (vozes) {
@@ -513,15 +462,11 @@
     });
   }
 
-  // Contato: texto, canais e formulário entram ao chegar
+  // Contato: texto e canais entram ao chegar
   if (document.querySelector('.contato')) {
     gsap.from('.contato__copy > *, .canais li', {
       y: 30, opacity: 0, stagger: 0.07, duration: 0.9, ease: 'power3.out',
       scrollTrigger: { trigger: '.contato', start: 'top 70%' },
-    });
-    gsap.from('.contato__form', {
-      y: 50, opacity: 0, duration: 1, ease: 'power3.out',
-      scrollTrigger: { trigger: '.contato', start: 'top 60%' },
     });
   }
 
