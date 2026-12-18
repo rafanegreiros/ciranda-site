@@ -1,0 +1,14 @@
+# Site da Ciranda na Hostinger (domínio principal: cirandaparaoamanha.org.br)
+DirectoryIndex index.html
+Options -Indexes
+RewriteEngine On
+RewriteRule (^|/)\.git(/|$|ignore) - [R=404,L]
+RewriteRule ^README\.md$ - [R=404,L]
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://cirandaparaoamanha.org.br%{REQUEST_URI} [R=302,L]
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|csv)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

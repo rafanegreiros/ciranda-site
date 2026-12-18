@@ -31,15 +31,18 @@
 
   const carregar = () => {
     const exemplo = location.hash === '#exemplo';
-    const fonte = exemplo ? 'dados/vaquinha-exemplo.csv' : (PLANILHA_CSV || 'dados/vaquinha.csv');
-    fetch(fonte, { cache: 'no-cache' })
+    const ler = (fonte) => fetch(fonte, { cache: 'no-cache' })
       .then((r) => (r.ok ? r.text() : Promise.reject(r.status)))
       .then((txt) => {
         const dados = {};
         txt.trim().split(/\r?\n/).slice(1).forEach((l) => { const [k, v] = l.split(','); if (k) dados[k.trim()] = (v || '').trim(); });
-        mostrar(dados, exemplo);
-      })
-      .catch(() => mostrar({}, false));
+        // só aceita número inteiro: resposta estranha da planilha não pode virar valor na página
+        return /^\d+$/.test(dados.arrecadado) ? dados : Promise.reject('dados inválidos');
+      });
+    // se a planilha não responder, usa a última cópia guardada no site
+    const local = 'dados/vaquinha.csv';
+    const busca = exemplo ? ler('dados/vaquinha-exemplo.csv') : (PLANILHA_CSV ? ler(PLANILHA_CSV).catch(() => ler(local)) : ler(local));
+    busca.then((dados) => mostrar(dados, exemplo)).catch(() => mostrar({}, false));
   };
   carregar();
   window.addEventListener('hashchange', () => { if (location.hash === '#exemplo' || location.hash === '#meta') carregar(); });
