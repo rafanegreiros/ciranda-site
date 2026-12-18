@@ -1,8 +1,8 @@
 /* Vaquinha · Projeto VOA e continuidade das ações da Ciranda
-   O valor arrecadado vem de dados/vaquinha.csv (depois, de uma planilha publicada).
+   O valor arrecadado vem da planilha da ONG; sem ela, de dados/vaquinha.csv.
    #exemplo mostra valores fictícios, sinalizados com uma faixa. */
 (() => {
-  const PLANILHA_CSV = ''; // na publicação: link CSV da aba da vaquinha
+  const PLANILHA_CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSZZPMMT2ejsmsTwNcAt2rXQcyttGOoI0uxM5HEPwdTYam2SDZ0_KRoE1ITx6WmRkmlWG2AJHg3zdnI/pub?gid=1760201308&single=true&output=csv'; // aba "Site" da planilha, só totais
   const META = 160000;
 
   const $ = (s) => document.querySelector(`[data-vq="${s}"]`);
