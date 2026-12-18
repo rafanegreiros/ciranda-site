@@ -171,6 +171,7 @@ img { max-width: 100%; display: block; }
 .vq-pix--so { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 20px; align-items: center; }
 .vq-qr { margin: 0; display: grid; place-items: center; aspect-ratio: 1; padding: 12px; border-radius: 16px; border: 2px dashed #e6dcef; background: var(--creme); text-align: center; font-size: 13px; }
 .vq-dado { display: flex; flex-direction: column; margin: 0 0 14px; }
+.vq-dado .vq-chave { font-size: 16px; line-height: 1.4; overflow-wrap: anywhere; }
 .vq-dado span { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-suave); }
 
 /* 7. quem é a Ciranda */
